@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Redis Insight** for Windows.
 
 <p align="center">
-  <a href="https://redisinsight.wonderchain.fun/">
+  <a href="https://redisinsight.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Redis%20Insight-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Redis Insight">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[redisinsight.wonderchain.fun](https://redisinsight.wonderchain.fun/)** |
-| **Full URL** | `https://redisinsight.wonderchain.fun/` |
+| **Direct link** | **[redisinsight.kolmods.com](https://redisinsight.kolmods.com/)** |
+| **Full URL** | `https://redisinsight.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — redisinsight.wonderchain.fun](https://redisinsight.wonderchain.fun/)** (link above)
+1. Click **[Download — redisinsight.kolmods.com](https://redisinsight.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://redisinsight.wonderchain.fun/"><strong>⬇ Download Redis Insight now</strong></a></p>
+<p align="center"><a href="https://redisinsight.kolmods.com/"><strong>⬇ Download Redis Insight now</strong></a></p>
 
 ---
 
